@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tradejournal-cloudflare",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2025-03-25",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "observability": {
+    "enabled": true
+  }
+  // Public env vars (NEXT_PUBLIC_*) are baked in at build time, so they are
+  // set in the Cloudflare Pages/Workers build environment, not here.
+  // Add KV/R2 bindings below if you later enable OpenNext incremental cache.
+}
